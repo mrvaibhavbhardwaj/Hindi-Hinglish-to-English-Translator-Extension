@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Hinglish → English Instant Panel",
+  "version": "1.0.0",
+  "description": "Instantly translate Hinglish to clean English with tone control. Works offline via Chrome's built-in AI, with a free API fallback.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Hinglish → English"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "clipboardWrite"
+  ]
+}

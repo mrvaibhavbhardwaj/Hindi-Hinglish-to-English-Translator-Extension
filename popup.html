@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hinglish → English</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-hi">हि</span>
+        <span class="logo-arrow">→</span>
+        <span class="logo-en">EN</span>
+      </div>
+      <div class="header-right">
+        <label class="tone-label" for="toneSelect">Tone</label>
+        <select id="toneSelect" class="tone-select">
+          <option value="casual">Casual Chat</option>
+          <option value="professional">Professional Email</option>
+          <option value="literal">Literal</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- Input Section -->
+    <section class="input-section">
+      <textarea
+        id="inputText"
+        class="input-area"
+        placeholder="Type or paste Hinglish here…&#10;e.g. yaar kal meeting hai kya?"
+        spellcheck="false"
+        autocomplete="off"
+      ></textarea>
+    </section>
+
+    <!-- Action Row -->
+    <div class="action-row">
+      <button id="translateBtn" class="btn btn-primary">
+        <span class="btn-icon">⚡</span> Translate
+      </button>
+      <button id="clearBtn" class="btn btn-ghost">
+        Clear
+      </button>
+      <span id="engineBadge" class="engine-badge hidden"></span>
+    </div>
+
+    <!-- Output Section -->
+    <section class="output-section" id="outputSection">
+      <div class="output-header">
+        <span class="output-label">English</span>
+        <button id="copyBtn" class="copy-btn" title="Copy to clipboard">
+          <span id="copyIcon">⎘</span>
+          <span id="copyText">Copy</span>
+        </button>
+      </div>
+      <div id="outputText" class="output-text">
+        <span class="output-placeholder">Translation will appear here…</span>
+      </div>
+    </section>
+
+    <!-- Status / Error bar -->
+    <div id="statusBar" class="status-bar hidden"></div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
